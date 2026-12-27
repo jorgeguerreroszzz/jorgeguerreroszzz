@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 250" role="img" aria-label="Trains in Poland. How late will it really arrive? Data pipeline and delay prediction.">
+<style>.v{transform:translate(74px,72px);animation:v 11s ease-in-out infinite alternate}@keyframes v{0%,6%{transform:translate(74px,72px)}30%,38%{transform:translate(210px,72px)}62%,70%{transform:translate(378px,72px)}94%,100%{transform:translate(516px,72px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="588" height="248" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<path d="M42 78H548" stroke="#ece5d3" stroke-width="2.5"/><circle cx="42" cy="78" r="6" fill="#0d1117" stroke="#ece5d3" stroke-width="2.5"/><circle cx="210" cy="78" r="6" fill="#0d1117" stroke="#ece5d3" stroke-width="2.5"/><circle cx="378" cy="78" r="6" fill="#0d1117" stroke="#ece5d3" stroke-width="2.5"/><circle cx="548" cy="78" r="6" fill="#0d1117" stroke="#ece5d3" stroke-width="2.5"/>
+<g class="v"><rect x="-32" y="-15" width="64" height="24" rx="8" fill="#e0a93f"/>
+<path d="M-22 -7h11M-5 -7h11M12 -7h11" stroke="#0d1117" stroke-width="6"/></g>
+<text x="36" y="158" font-family="Georgia,'Times New Roman',serif" font-size="31" fill="#ece5d3">Trains in Poland</text>
+<text x="36" y="192" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="19" fill="#9fb3b0">How late will it really arrive?</text>
+<text x="36" y="218" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="19" fill="#9fb3b0">Data pipeline and delay prediction.</text>
+</svg>
